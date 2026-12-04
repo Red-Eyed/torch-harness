@@ -2,4 +2,5 @@ preset = "strict"
 project-includes = ["src", "tests"]
 project-excludes = [".venv", "build", "dist"]
 python-version = "3.11"
+python-interpreter-find-command = ["uv", "run", "--no-sync", "python", "-c", "import sys; print(sys.executable)"]
 search-path = ["src"]
